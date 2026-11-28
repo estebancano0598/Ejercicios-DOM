@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+input, select, textarea, button {
+  font: inherit;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+#contador {
+  font-size: 4rem;
+  margin: 16px 0;
+}
+
+#contador.verde {
+  color: green;
+}
