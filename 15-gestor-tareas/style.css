@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+input, select, textarea, button {
+  font: inherit;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+#aviso {
+  color: red;
+}
+
+#mensaje {
+  min-height: 20px;
+  color: #555;
+}
+
+li {
+  margin: 8px 0;
+}
+
+li button {
+  margin-left: 8px;
+}
+
+li.completada span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.filtro.activo {
+  background: #0066ff;
+  color: white;
+}
