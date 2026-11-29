@@ -1,0 +1,65 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+input, select, textarea, button {
+  font: inherit;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+.semaforo {
+  width: 120px;
+  background: #222;
+  border-radius: 20px;
+  padding: 15px;
+  margin-bottom: 16px;
+}
+
+.luz {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin: 10px 0;
+  opacity: 0.2;
+}
+
+#rojo {
+  background: red;
+}
+
+#amarillo {
+  background: yellow;
+}
+
+#verde {
+  background: lime;
+}
+
+.luz.encendida {
+  opacity: 1;
+  box-shadow: 0 0 25px currentColor;
+}
+
+#rojo {
+  color: red;
+}
+
+#amarillo {
+  color: yellow;
+}
+
+#verde {
+  color: lime;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario de registro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Formulario de registro</h1>
+
+  <form id="formulario" novalidate>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <p class="error" id="errorNombre"></p>
+
+    <input type="email" id="correo" placeholder="Correo">
+    <p class="error" id="errorCorreo"></p>
+
+    <input type="number" id="edad" placeholder="Edad">
+    <p class="error" id="errorEdad"></p>
+
+    <button type="submit">Registrarme</button>
+  </form>
+  <p id="exito"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
